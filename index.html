@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>태윤산업 · 아트이엔씨</title>
+<meta name="description" content="(주)태윤산업(갱폼·알폼 거푸집)과 (주)아트이엔씨(철근콘크리트공사). 원하시는 회사를 선택하세요.">
+<link rel="icon" href="taeyun/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin media="(min-width: 1025px)" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.woff2">
+<link rel="stylesheet" media="(min-width: 1025px)" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<link rel="stylesheet" media="(max-width: 1024px)" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" media="(max-width: 1024px)" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #fff; background: #0c0c0c; word-break: keep-all; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .serif { font-family: "Cormorant Garamond", "Times New Roman", serif; }
+
+  .gw-top { position: fixed; inset: 0 0 auto 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; height: 84px; padding: 0 40px; border-bottom: 1px solid rgba(255, 255, 255, .14); }
+  .gw-brand { display: flex; align-items: center; gap: 14px; font-family: "Cormorant Garamond", serif; font-size: 17px; font-weight: 600; letter-spacing: .2em; }
+  .gw-brand i { width: 28px; height: 1px; background: rgba(255, 255, 255, .5); }
+  .gw-tel { font-family: "Cormorant Garamond", serif; font-size: 19px; font-weight: 600; letter-spacing: .06em; }
+
+  .gw-split { display: flex; height: 100vh; height: 100svh; min-height: 620px; }
+  .gw-half { position: relative; flex: 1 1 0; display: flex; align-items: center; justify-content: center; overflow: hidden; transition: flex-grow .7s cubic-bezier(.2, .7, .2, 1); }
+  .gw-half + .gw-half { border-left: 1px solid rgba(255, 255, 255, .18); }
+  .gw-bg { position: absolute; inset: 0; background-size: cover; background-position: center; transform: scale(1.06); transition: transform 1.6s cubic-bezier(.2, .7, .2, 1); }
+  .gw-half::after { content: ""; position: absolute; inset: 0; transition: background .6s; }
+  .gw-taeyun::after { background: radial-gradient(70% 46% at 50% 47%, rgba(20, 14, 13, .6), transparent), linear-gradient(0deg, rgba(22, 17, 16, .9), rgba(52, 26, 25, .58)); }
+  .gw-artenc::after { background: radial-gradient(70% 46% at 50% 47%, rgba(4, 14, 30, .56), transparent), linear-gradient(0deg, rgba(5, 18, 38, .84), rgba(0, 49, 97, .38)); }
+  .gw-body { position: relative; z-index: 2; max-width: 520px; padding: 0 32px; text-align: center; }
+  .gw-logo { display: block; height: 58px; width: auto; margin: 0 auto 44px; }
+  .gw-label { display: inline-flex; align-items: center; gap: 14px; font-family: "Cormorant Garamond", serif; font-size: 18px; font-style: italic; letter-spacing: .04em; color: rgba(255, 255, 255, .85); }
+  .gw-label::before, .gw-label::after { content: ""; width: 32px; height: 1px; background: currentColor; opacity: .6; }
+  .gw-body h2 { margin-top: 26px; font-size: clamp(30px, 3.2vw, 46px); font-weight: 300; line-height: 1.32; letter-spacing: -.035em; }
+  .gw-body h2 strong { font-weight: 600; }
+  .gw-company { margin-top: 22px; font-size: 16px; color: rgba(255, 255, 255, .78); letter-spacing: .01em; }
+  .gw-company b { font-weight: 600; color: #fff; }
+  .gw-btn { display: inline-flex; align-items: center; gap: 16px; height: 56px; margin-top: 40px; padding: 0 32px; background: #fff; color: #111; font-size: 15px; font-weight: 600; letter-spacing: .06em; transition: background .25s, color .25s; }
+  .arr { position: relative; display: inline-block; width: 22px; height: 1px; background: currentColor; transition: width .3s; }
+  .arr::after { content: ""; position: absolute; right: 0; top: -3px; width: 7px; height: 7px; border-top: 1px solid currentColor; border-right: 1px solid currentColor; transform: rotate(45deg); }
+
+  @media (hover: hover) and (min-width: 900px) {
+    .gw-half:hover { flex-grow: 1.22; }
+    .gw-half:hover .gw-bg { transform: scale(1); }
+    .gw-half:hover .gw-btn { background: #111; color: #fff; }
+    .gw-half:hover .arr { width: 34px; }
+    .gw-split:hover .gw-half:not(:hover)::after { background: rgba(8, 8, 8, .82); }
+  }
+
+  .gw-foot { position: fixed; inset: auto 0 0 0; z-index: 10; display: flex; justify-content: center; gap: 18px; padding: 22px 20px; font-size: 13px; color: rgba(255, 255, 255, .6); text-align: center; flex-wrap: wrap; }
+  .gw-foot i { font-style: normal; opacity: .4; }
+  .draft-badge { position: fixed; left: 50%; top: 100px; transform: translateX(-50%); z-index: 20; max-width: calc(100% - 32px); padding: 9px 14px; background: rgba(17, 17, 17, .86); color: #f1efe9; font-size: 12.5px; line-height: 1.5; white-space: nowrap; }
+
+  @media (max-width: 899px) {
+    .gw-top { height: 64px; padding: 0 20px; background: rgba(10, 10, 10, .35); backdrop-filter: blur(6px); }
+    .gw-brand { font-size: 13px; letter-spacing: .14em; gap: 10px; }
+    .gw-brand i { width: 16px; }
+    .gw-tel { font-size: 16px; }
+    .gw-split { flex-direction: column; min-height: 640px; }
+    .gw-half + .gw-half { border-left: 0; border-top: 1px solid rgba(255, 255, 255, .18); }
+    .gw-taeyun .gw-body { padding-top: 48px; }
+    .gw-body h2 { margin-top: 16px; font-size: 27px; }
+    .gw-label { font-size: 15px; }
+    .gw-company { margin-top: 12px; font-size: 14px; }
+    .gw-btn { height: 48px; margin-top: 22px; padding: 0 24px; font-size: 14px; }
+    .gw-logo { height: 38px; margin-bottom: 20px; }
+    .gw-foot { position: static; background: #0c0c0c; }
+    .draft-badge { top: auto; bottom: 10px; left: 10px; right: 10px; transform: none; white-space: normal; font-size: 11.5px; }
+  }
+  /* PC 전용 글꼴·글자 크기 — 값은 src/common/type-pc.css 의 :root 를 그대로 쓴다 */
+  @media (min-width: 1025px) {
+    :root {
+    --font: "SUIT Variable", SUIT, sans-serif;
+    --serif: "SUIT Variable", SUIT, sans-serif;
+
+    --t-hero: clamp(52px, 4.45vw, 64px);   /* 메인 첫 화면 제목 · Bold */
+    --t-page: clamp(42px, 3.35vw, 48px);   /* 서브페이지 머리 제목 · Bold */
+    --t-h2: clamp(36px, 3.05vw, 44px);     /* 섹션 제목 · SemiBold */
+    --t-h2s: clamp(36px, 2.8vw, 40px);     /* 반쪽 칸에 들어가는 섹션 제목 · SemiBold */
+    --t-h3l: 28px;                         /* 서브 제목 · Medium */
+    --t-h3m: 24px;
+    --t-h3: 22px;
+    --t-lead: 18px;                        /* 소개 문장 · Regular */
+    --t-body-l: 17px;
+    --t-body: 16px;                        /* 본문 · Regular */
+    --t-ui: 16px;                          /* 메뉴·버튼 · Medium */
+    --t-ui-s: 15px;
+    --t-cap: 14px;                         /* 보조 설명 · Regular */
+    --t-cap-s: 13px;
+    --t-num: clamp(48px, 3.9vw, 56px);     /* 핵심 숫자 · Bold */
+  }
+    body { font-family: var(--font); letter-spacing: -.01em; font-synthesis: none; }
+    .gw-tel, .gw-foot { font-variant-numeric: tabular-nums lining-nums; }
+    .draft-badge { font-size: var(--t-cap-s); letter-spacing: 0; }
+    .gw-brand { font-family: var(--font); font-size: var(--t-ui-s); font-weight: 600; letter-spacing: .08em; }
+    .gw-tel { font-family: var(--font); font-size: var(--t-ui); font-weight: 600; letter-spacing: 0; }
+    .gw-label { font-family: var(--font); font-size: var(--t-ui-s); font-style: normal; font-weight: 500; letter-spacing: .02em; }
+    .gw-body h2 { font-size: clamp(42px, 3.6vw, 52px); font-weight: 700; line-height: 1.3; letter-spacing: -.03em; }
+    .gw-body h2 strong { font-weight: inherit; }
+    .gw-company { font-size: var(--t-body-l); letter-spacing: -.01em; }
+    .gw-btn { font-size: var(--t-ui); font-weight: 500; letter-spacing: -.005em; }
+    .gw-foot { font-size: var(--t-cap-s); letter-spacing: 0; }
+  }
+</style>
+</head>
+<body>
+  <header class="gw-top">
+    <div class="gw-brand"><span>TAEYUN</span><i></i><span>ART E&amp;C</span></div>
+    <a class="gw-tel" href="tel:02-899-8901">02-899-8901</a>
+  </header>
+
+  <main class="gw-split">
+    <a class="gw-half gw-taeyun" href="taeyun/index.html">
+      <div class="gw-bg" style="background-image:url('assets/img/left.jpg')"></div>
+      <div class="gw-body">
+        <img class="gw-logo" src="taeyun/assets/img/logo-white.svg" alt="(주)태윤산업">
+        <span class="gw-label">Formwork Systems</span>
+        <h2>갱폼·알폼<br><strong>견적이 필요하신 분</strong></h2>
+        <p class="gw-company">갱폼 제작·납품, 알폼 임대, 특수갱폼</p>
+        <span class="gw-btn">바로가기 <span class="arr"></span></span>
+      </div>
+    </a>
+    <a class="gw-half gw-artenc" href="artenc/index.html">
+      <div class="gw-bg" style="background-image:url('assets/img/right.jpg')"></div>
+      <div class="gw-body">
+        <img class="gw-logo" src="artenc/assets/img/logo-white.svg" alt="(주)아트이엔씨">
+        <span class="gw-label">Reinforced Concrete</span>
+        <h2>골조 공사<br><strong>업체를 찾으시는 분</strong></h2>
+        <p class="gw-company">거푸집·철근·콘크리트 타설 일괄 시공</p>
+        <span class="gw-btn">바로가기 <span class="arr"></span></span>
+      </div>
+    </a>
+  </main>
+
+  <footer class="gw-foot"><span>경기도 광명시 일직로 43, GIDC C동 1512호</span><i>|</i><span>T 02-899-8901</span><i>|</i><span>© 2026 TAEYUN INDUSTRY · ART E&amp;C</span></footer>
+  <div class="draft-badge">시안 V7 · 첫 화면</div>
+</body>
+</html>
